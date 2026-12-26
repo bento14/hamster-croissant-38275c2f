@@ -1,41 +1,46 @@
-# Candidates — Hamster vs. Croissant (38275c2f)
+# Concept comparison — Hamster vs. Croissant
 
-Judge criteria in order: (1) tiny determined hamster hauling a giant
-bakery croissant across a cozy kitchen counter; (2) wordless comedy reads
-at a glance — strain, tiny scale, oversized pastry, no lettering;
-(3) visual storytelling from effort to outcome; (4) charm and craft;
-(5) a fresh comic idea, not generic clip-art. Clutter does not score.
+Judge order: a tiny determined hamster hauling a giant bakery
+croissant across a cozy counter; wordless comedy that reads at a
+glance; visual storytelling from effort to outcome; charm and
+craft; a fresh comic idea rather than generic clip-art. Clutter
+earns nothing. Three renders were compared criterion by criterion.
 
-## A. Red-scarf rescue haul, stylized 3D CGI (CHOSEN, after one edit)
-Tiny hamster left in a flowing red scarf, leaning back, eyes squeezed
-shut, hauling a rope tied to a croissant many times its size; glowing
-breadbox doorway at the left edge is the destination, empty plate at
-right is the origin, crumb/flour trail between. First render floated the
-croissant in mid-air — a known flaw, so it was edited down onto the
-counter with contact shadow and scrape crumbs before shipping. Wins
-criteria 1, 3 and 4: clearest scale contrast, complete
-plate-to-hideout story, warmest light and character. Weakness: the
-hamster is small at thumbnail size; the red scarf and taut rope keep it
-findable, verified at 256px.
+## A. Red-scarf rescue haul (shipped, after one edit)
 
-## B. Gouache tug-of-war, gritted teeth
-Flat picture-book gouache, hamster horizontal with an angry grimace,
-red ribbon harness, paw prints in flour, matchbox hideout, jam jar.
-Strongest strain expression (criterion 2), but the anger costs charm,
-the checkered cloth foreground and cropped croissant add clutter, and
-the ribbon loop reads ambiguously. Loses 4 and partly 3.
+Stylized 3D CGI. The hamster leans back at the left, red scarf
+flowing, eyes squeezed shut, both paws on a rope tied to a croissant
+many times its size. The empty plate at the right is where the
+pastry escaped from; the glowing breadbox doorway at the left is
+where it is being rescued to; crumbs and flour skid marks trace the
+route between. Scale contrast, strain, and story all read instantly,
+and the warm morning light gives it the most charm of the three.
 
-## C. Butter-pat slip, cinematic 3D
-Hamster in red scarf slipping on a butter pat while towing the
-croissant toward a round hideout door. Freshest single gag (criterion
-5), but the hamster looks like it is strolling, not straining, the rope
-hangs loose and the croissant is only ~2.5x its size. Loses 1 and 2,
-the two heaviest criteria.
+Review caught one known flaw: the first render floated the
+croissant in mid-air. It was edited down onto the counter with a
+contact shadow and scrape crumbs before shipping, then finished
+with a small colour and contrast lift. Checked at full size and as
+a thumbnail: wordless, one hamster, one croissant, pastry grounded,
+the red scarf keeping the tiny hero findable at small size.
+
+## B. Gouache tug-of-war
+
+Flat picture-book gouache, hamster horizontal, teeth gritted, red
+ribbon harness, paw prints in flour, matchbox hideout. The strain
+expression is the strongest of the three, but the anger costs
+charm, a checkered cloth crowds the foreground, the croissant is
+cropped, and the ribbon loop reads ambiguously at a glance.
+
+## C. Butter-pat slip
+
+Cinematic 3D, hamster slipping on a butter pat while towing the
+croissant toward a round hideout door. The freshest single gag, yet
+the hamster looks like it is strolling rather than straining, the
+rope hangs loose, and the pastry is barely twice its size, so the
+two heaviest criteria both weaken.
 
 ## Verdict
-A-after-edit wins head-to-head: it is the only candidate strong on all
-of scene, glance-read, story and charm at once. Finishing pass: +4%
-colour, +3% contrast, mild unsharp, JPEG q92 (307,118 bytes,
-1024x1024). Verified full-size and at 256px thumbnail: wordless, duel
-unmistakable, no text or watermark, exactly one hamster and one
-croissant, croissant grounded on the counter.
+
+A is the only concept strong on scene, glance-read, story, and
+charm at the same time, so the edited A ships at 1024x1024, far
+under the 1 MiB gate, with no text and no watermark.

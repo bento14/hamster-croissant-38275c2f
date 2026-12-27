@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
-"""Hamster vs. Croissant: The Wordless Rescue entry.
+"""Hamster vs. Croissant: The Wordless Rescue, version 2.
 
-Ships one square, wordless illustration: a tiny hamster in a red scarf
-leans back with its eyes squeezed shut, hauling a rope tied to a giant
-croissant across a wooden counter, from the empty plate it escaped to
-the glowing breadbox doorway it is headed for. The gate wants
-/output/entry.png to be a whole PNG or JPEG, at most 1 MiB, exactly
-1024x1024. The shipped picture is JPEG-encoded, which the gate
-allows, so the flaky detail stays far under the size cap.
+One square, wordless picture: a tiny hamster in a flowing red
+scarf leans back with its whole round body, brows down and teeth
+gritted, hauling one thick rope tied to a croissant many times
+its size. Its heels have dug two skid furrows through spilled
+flour; the giant pastry tips toward it, nose plowing crumbs,
+away from the empty plate at the right. A clean deep-teal wall
+keeps the duel readable at a glance, with no text anywhere.
+
+The gate wants /output/entry.png to be a whole PNG or JPEG, at
+most 1 MiB, exactly 1024x1024. The shipped picture is
+JPEG-encoded, which the gate allows, so the flaky detail stays
+far under the size cap.
 """
 import os
 import struct
@@ -18,10 +23,10 @@ EDGE = 1024
 
 
 def png_dimensions(data):
-    """(width, height) from IHDR if data is a *whole* PNG, else None.
+    """(width, height) from IHDR if data is a whole PNG, else None.
 
-    Whole means the IEND chunk ends the file exactly: a PNG cut short
-    or padded with trailing bytes is rejected, matching the JPEG side.
+    Whole means the IEND chunk ends the file exactly: a PNG cut
+    short or padded with trailing bytes is rejected.
     """
     if len(data) < 45 or data[:8] != b"\x89PNG\r\n\x1a\n":
         return None
@@ -33,13 +38,12 @@ def png_dimensions(data):
 
 
 def jpeg_dimensions(data):
-    """(width, height) for a *whole* JPEG, else None.
+    """(width, height) for a whole JPEG, else None.
 
-    The gate wants a complete picture, not a header: this demands the
-    start-of-image and end-of-image markers at the very ends, header
-    segment lengths that all land inside the file, a start-of-frame
-    segment carrying the size, and a start-of-scan segment after it.
-    A truncated or padded file returns None.
+    Demands start/end-of-image markers at the very ends, header
+    segment lengths landing inside the file, a start-of-frame
+    segment carrying the size, and a start-of-scan after it, so a
+    truncated or padded file returns None.
     """
     if len(data) < 4 or data[:2] != b"\xff\xd8" or data[-2:] != b"\xff\xd9":
         return None
@@ -47,13 +51,21 @@ def jpeg_dimensions(data):
     pos = 2
     while pos + 4 <= len(data):
         if data[pos] != 0xFF:
-            return None  # header segments run contiguously up to the scan
+            return None
         while pos + 1 < len(data) and data[pos + 1] == 0xFF:
-            pos += 1  # fill bytes may pad a marker; they carry no segment
+            pos += 1  # fill bytes pad a marker, carry no segment
         if pos + 4 > len(data):
             return None
         marker = data[pos + 1]
-        if marker == 0xDA:  # start of scan: entropy data runs to the EOI
+        if marker == 0xDA:  # start of scan: entropy runs to EOI
+            # A scan header with no entropy bytes before the EOI is
+            # a header-only file, not a picture: demand real scan
+            # data between the SOS segment and the final marker.
+            if pos + 4 > len(data):
+                return None
+            scan_len = struct.unpack(">H", data[pos + 2:pos + 4])[0]
+            if scan_len < 2 or pos + 2 + scan_len >= len(data) - 2:
+                return None
             return dims
         if marker in (0x01, 0xD8) or 0xD0 <= marker <= 0xD9:
             pos += 2  # standalone markers carry no length field
@@ -61,7 +73,7 @@ def jpeg_dimensions(data):
         length = struct.unpack(">H", data[pos + 2:pos + 4])[0]
         if length < 2 or pos + 2 + length > len(data):
             return None
-        if marker in (0xC0, 0xC1, 0xC2):  # start of frame carries the size
+        if marker in (0xC0, 0xC1, 0xC2):  # start of frame: the size
             if length < 7:
                 return None
             height, width = struct.unpack(">HH", data[pos + 5:pos + 9])
@@ -73,13 +85,12 @@ def jpeg_dimensions(data):
 def check_picture(data, label):
     """Raise SystemExit unless data passes the gate exactly.
 
-    Plain raises, not asserts: the grader may run Python optimised,
-    and the validation must survive that.
+    Plain raises, not asserts, so optimised runs still validate.
     """
     if not data:
         raise SystemExit(f"{label}: empty file")
     if len(data) > MAX_BYTES:
-        raise SystemExit(f"{label}: {len(data)} bytes is over the 1 MiB cap")
+        raise SystemExit(f"{label}: {len(data)} bytes over the 1 MiB cap")
     dims = png_dimensions(data) or jpeg_dimensions(data)
     if dims is None:
         raise SystemExit(f"{label}: not a whole PNG or JPEG")

@@ -7,18 +7,22 @@
 A single wordless square picture entered in the make.fun
 competition `u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f`.
 
-Morning on the kitchen counter. One tiny hamster in a flowing red
-scarf leans back with its whole round body, eyes squeezed shut,
-hauling a rope tied to a croissant many times its size. The giant
-flaky pastry scrapes across the wood, shedding crumbs and flour
-skid marks, away from the empty plate it escaped and toward the
-hamster's glowing breadbox doorway. Nobody speaks and nothing is
-labelled: the strain, the scale, and the rescue carry the joke.
+Version 2, restaged for a cleaner read. One tiny hamster in a
+flowing red scarf leans back with its whole round body, brows
+down and teeth gritted, hauling one thick rope tied to a
+croissant many times its size. Its heels have dug two skid
+furrows through spilled flour; the giant flaky pastry tips
+toward it, nose plowing crumbs, away from the empty plate at
+the right. A clean deep-teal wall replaces the busy kitchen so
+the golden pastry, cream hamster and red scarf pop at a glance.
+Nobody speaks and nothing is labelled: the strain, the scale,
+and the rescue carry the joke.
 
 Running `main.py` validates the shipped picture (whole JPEG or PNG,
 1024x1024, under 1 MiB) and writes it to `/output/entry.png`,
-checking the written bytes again afterwards. The three rendered
-concepts and why this one won are compared in `CANDIDATES.md`.
+checking the written bytes again afterwards. The five rendered
+concepts, the head-to-head gate against version 1, and why this
+one won are compared in `CANDIDATES.md`.
 
 ## Run
 

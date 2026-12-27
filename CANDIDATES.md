@@ -1,46 +1,64 @@
-# Concept comparison — Hamster vs. Croissant
+# Concept comparison v2 — Hamster vs. Croissant
 
-Judge order: a tiny determined hamster hauling a giant bakery
-croissant across a cozy counter; wordless comedy that reads at a
-glance; visual storytelling from effort to outcome; charm and
-craft; a fresh comic idea rather than generic clip-art. Clutter
-earns nothing. Three renders were compared criterion by criterion.
+Judge order: (1) tiny determined hamster hauling a giant croissant
+across a cozy counter, (2) wordless comedy at a glance — strain,
+tiny scale, oversized pastry, (3) visual storytelling effort to
+outcome, (4) charm and craft, clean staging, (5) fresh gag.
+Clutter earns nothing.
 
-## A. Red-scarf rescue haul (shipped, after one edit)
+Why v1 (rank 610 -> 917/1428) needed replacing: the hamster was
+small at the left edge with eyes squeezed shut, reading sleepy
+rather than straining; the rope was thin; the busy kitchen
+background (utensils, jars, plants, cropped breadbox) competed
+with the duel; warm hamster and croissant sat on a warm
+background, so the hero camouflaged at thumbnail size.
 
-Stylized 3D CGI. The hamster leans back at the left, red scarf
-flowing, eyes squeezed shut, both paws on a rope tied to a croissant
-many times its size. The empty plate at the right is where the
-pastry escaped from; the glowing breadbox doorway at the left is
-where it is being rescued to; crumbs and flour skid marks trace the
-route between. Scale contrast, strain, and story all read instantly,
-and the warm morning light gives it the most charm of the three.
+Five v2 renders were compared criterion by criterion, plus a
+head-to-head gate against v1.
 
-Review caught one known flaw: the first render floated the
-croissant in mid-air. It was edited down onto the counter with a
-contact shadow and scrape crumbs before shipping, then finished
-with a small colour and contrast lift. Checked at full size and as
-a thumbnail: wordless, one hamster, one croissant, pastry grounded,
-the red scarf keeping the tiny hero findable at small size.
+## A. Teal-wall tug (shipped)
 
-## B. Gouache tug-of-war
+Stylized 3D CGI. The hamster is large at left-center, leaning
+back with its whole round body, brows down, teeth gritted,
+cheeks puffed, both paws on one thick taut rope. Heels have dug
+two flour skid furrows. The enormous croissant tips toward the
+hamster, nose plowing crumbs, empty plate at the right marking
+where it came from. A clean deep-teal wall replaces the busy
+kitchen: golden pastry, cream hamster and red scarf all pop
+against it, and the duel reads in under two seconds at 256px.
 
-Flat picture-book gouache, hamster horizontal, teeth gritted, red
-ribbon harness, paw prints in flour, matchbox hideout. The strain
-expression is the strongest of the three, but the anger costs
-charm, a checkered cloth crowds the foreground, the croissant is
-cropped, and the ribbon loop reads ambiguously at a glance.
+## B. Gouache flag
 
-## C. Butter-pat slip
+Flat picture-book gouache, hamster stretched horizontal in
+mid-air like a flag on the rope. Freshest gag and cleanest
+staging, but the croissant is cropped at the right edge and
+feet off the counter weaken criterion 1 (dragging across the
+counter).
 
-Cinematic 3D, hamster slipping on a butter pat while towing the
-croissant toward a round hideout door. The freshest single gag, yet
-the hamster looks like it is strolling rather than straining, the
-rope hangs loose, and the pastry is barely twice its size, so the
-two heaviest criteria both weaken.
+## C. Spoon lever
 
-## Verdict
+3D CGI, hamster bracing against a wooden spoon. Cute determined
+face, but the spoon-and-rope mechanics confuse at a glance and
+the croissant is cropped.
 
-A is the only concept strong on scene, glance-read, story, and
-charm at the same time, so the edited A ships at 1024x1024, far
-under the 1 MiB gate, with no text and no watermark.
+## D. Watercolour sled-dog
+
+Hamster in a rope harness walking backward, paw prints in
+flour. Charming and clean, but the strain is mild, the pastry
+only about 2.5x the hamster, and the top half is empty.
+
+## E. A re-rendered softer / A edited
+
+Two attempts to soften A's fierce face: the edit sat the
+hamster upright and killed the lean; the re-render shrank the
+hamster and floated the croissant on its tip. Both lost the
+body dynamics that make A read.
+
+## Gate vs v1
+
+A beats v1 on criterion 2 (visible strain vs sleepy eyes),
+3 (flour furrows + tipping pastry show effort becoming
+movement), and 4 (clean teal staging vs cluttered kitchen).
+Criterion 1 is equal, 5 is a wash. A ships at 1024x1024,
+289762 bytes, no text, no watermark, one hamster, one
+croissant, verified full-size and at 256px thumbnail.
